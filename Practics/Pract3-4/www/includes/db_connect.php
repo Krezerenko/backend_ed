@@ -1,6 +1,6 @@
 <?php
 $db_host = 'mysql';
-$db_name = 'autoservice';
+$db_name = 'restaurant';
 $db_user = 'user';
 $db_pass = 'password';
 

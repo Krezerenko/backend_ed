@@ -1,8 +1,8 @@
 <?php
 return [
-    'title' => 'Auto Service',
-    'main_header' => 'Professional Auto Service',
-    'our_services' => 'Our Services',
+    'title' => 'Gourmet Restaurant',
+    'main_header' => 'Premium Restaurant Experience',
+    'our_menu' => 'Our Menu',
     'welcome_back' => 'Welcome back',
     'hello_guest' => 'Hello, Guest',
     'settings' => 'Settings',
